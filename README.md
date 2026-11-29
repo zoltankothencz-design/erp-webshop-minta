@@ -1,4 +1,24 @@
 # ERP-hez kapcsolódó webshop és marketing információs rendszer (mintaprojekt)
+## English summary
+
+A sample e-commerce system connected to an ERP, built with PHP 8, MySQL/MariaDB, vanilla JavaScript and jQuery, without a framework. The code was written with Claude Code, step by step, with git history.
+
+**What it shows**
+
+- Product, price and stock sync from the ERP, and order write-back with an idempotency key
+- Webshop with cart, checkout and transactional stock locking
+- REST API for products, categories and orders
+- Marketplace order import with duplicate protection, price and stock push, XML product feed
+- Google Ads cost import and offline conversion upload
+- AI-generated product descriptions (Claude API or a keyless mock) with human approval
+- Admin dashboard with sales, ad spend, ROAS and an integration log
+- 24 automated tests, input validation, logging
+
+**Limits**
+
+The company, brands and products are fictional. The ERP, marketplace and Google Ads services are simulated locally. The code follows the format of the real APIs but has not been tested against live accounts. It is a sample project, not production-ready.
+
+**Demo:** [static snapshot on GitHub Pages](https://zoltankothencz-design.github.io/erp-webshop-minta/demo/). Detailed documentation below and in `docs/` is in Hungarian.
 
 Egy kicsi, de teljes e-kereskedelmi rendszer **PHP 8 + MySQL/MariaDB + vanilla JavaScript + jQuery** alapon, keretrendszer nélkül.
 Arra készült, hogy egy valódi, ERP-hez kapcsolódó webshop-fejlesztés tipikus feladatait mutassa meg: termékek és készlet az ERP-ből,
