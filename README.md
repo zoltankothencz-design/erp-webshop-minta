@@ -20,6 +20,10 @@ The company, brands and products are fictional. The ERP, marketplace and Google 
 
 **Demo:** [static snapshot on GitHub Pages](https://zoltankothencz-design.github.io/erp-webshop-minta/demo/). Detailed documentation below and in `docs/` is in Hungarian.
 
+---
+
+## Magyar leírás
+
 Egy kicsi, de teljes e-kereskedelmi rendszer **PHP 8 + MySQL/MariaDB + vanilla JavaScript + jQuery** alapon, keretrendszer nélkül.
 Arra készült, hogy egy valódi, ERP-hez kapcsolódó webshop-fejlesztés tipikus feladatait mutassa meg: termékek és készlet az ERP-ből,
 rendelések az ERP felé, marketplace-integráció, Google Ads, AI-támogatás, és mindez tesztelve, naplózva, verziókezelve.
